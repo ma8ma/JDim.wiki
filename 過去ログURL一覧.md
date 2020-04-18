@@ -1,0 +1,46 @@
+No.     | Created at             | URL                                                      | 2ch.sc
+---     | ---                    | ---                                                      | ---
+JD 01   | 2006-01-14T22:29:22    | http://pc8.2ch.net/test/read.cgi/linux/1137245362/       | N/A
+JD 02   | 2006-08-15T10:47:54    | http://pc10.2ch.net/test/read.cgi/linux/1155578592/      | N/A
+JD 03   | 2007-02-12T13:26:34    | http://pc11.2ch.net/test/read.cgi/linux/1171254394/      | N/A
+JD 04   | 2007-07-02T19:31:28    | http://pc11.2ch.net/test/read.cgi/linux/1183372288/      | N/A
+JD 05   | 2008-02-04T21:02:59    | http://pc11.2ch.net/test/read.cgi/linux/1202126579/      | N/A
+JD 06   | 2008-08-31T22:45:04    | http://pc11.2ch.net/test/read.cgi/linux/1220190304/      | N/A
+JD 07   | 2009-01-24T02:03:16    | http://pc11.2ch.net/test/read.cgi/linux/1232730196/      | N/A
+JD 08   | 2009-09-29T22:38:24    | http://pc11.2ch.net/test/read.cgi/linux/1254231504/      | N/A
+JD 09   | 2010-06-12T08:36:15    | http://hibari.2ch.net/test/read.cgi/linux/1276299375/    | N/A
+JD 10   | 2011-02-21T20:44:10.74 | http://hibari.2ch.net/test/read.cgi/linux/1298288650/    | N/A
+JD 11   | 2011-10-16T15:25:12.95 | http://engawa.2ch.net/test/read.cgi/linux/1318746312/    | N/A
+JD 12   | 2013-02-12T23:37:10.31 | http://maguro.2ch.net/test/read.cgi/linux/1360679830/    | [sc12]
+JD 13   | 2014-06-05T22:30:56.34 | http://hayabusa6.2ch.net/test/read.cgi/linux/1401975056/ | [sc13]
+JD 14   | 2015-02-18T08:39:38.72 | http://hayabusa6.2ch.net/test/read.cgi/linux/1424216378/ | [sc14]
+JD 15   | 2015-03-14T14:41:50.88 | http://hayabusa6.2ch.net/test/read.cgi/linux/1426311710/ | [sc15]
+JD 16   | 2015-04-04T08:38:15.47 | http://hayabusa6.2ch.net/test/read.cgi/linux/1428104295/ | [sc16]
+JD 16.1 | 2015-04-16T18:38:08.63 | http://hayabusa6.2ch.net/test/read.cgi/linux/1429177088/ | [sc16-1]
+JD 17   | 2015-05-11T19:14:40.03 | http://hayabusa6.2ch.net/test/read.cgi/linux/1431339280/ | [sc17-1]
+JD 17   | 2015-05-15T20:13:02.70 | http://mao.2ch.net/test/read.cgi/linux/1494846782/       | [sc17-2]
+JD 19   | 2017-10-06T20:22:29.98 | http://mao.5ch.net/test/read.cgi/linux/1507288949/       | [sc19]
+JD 20   | 2018-01-21T20:56:56.36 | http://mao.5ch.net/test/read.cgi/linux/1516535816/       | [sc20]
+JD 21   | 2018-10-28T01:06:34.93 | http://mao.5ch.net/test/read.cgi/linux/1540656394/       | [sc21]
+JD 22   | 2019-03-06T22:06:28.90 | http://mao.5ch.net/test/read.cgi/linux/1551877588/       | [sc22]
+JDim 01 | 2019-03-07T01:24:02.89 | http://mao.5ch.net/test/read.cgi/linux/1551889442/       | [sc-im01]
+JDim 02 | 2020-03-19T21:09:04.43 | http://mao.5ch.net/test/read.cgi/linux/1584619744/       | [sc-im02]
+
+- hayabusa6 までは XXX.5ch.net にリダイレクトされる (2020-04-18)
+- mao は mao.2ch.net でもアクセス可能 (2020-04-18)
+- XXX.2ch.sc のURLは maguro.2ch.sc へリダイレクトされる (2020-04-18)
+
+[sc12]: http://maguro.2ch.sc/test/read.cgi/linux/1360679830/
+[sc13]: http://hayabusa6.2ch.sc/test/read.cgi/linux/1401975056/
+[sc14]: http://hayabusa6.2ch.sc/test/read.cgi/linux/1424216378/
+[sc15]: http://hayabusa6.2ch.sc/test/read.cgi/linux/1426311710/
+[sc16]: http://hayabusa6.2ch.sc/test/read.cgi/linux/1428104295/
+[sc16-1]: http://hayabusa6.2ch.sc/test/read.cgi/linux/1429177088/
+[sc17-1]: http://hayabusa6.2ch.sc/test/read.cgi/linux/1431339280/
+[sc17-2]: http://mao.2ch.sc/test/read.cgi/linux/1494846782/
+[sc19]: http://mao.2ch.sc/test/read.cgi/linux/1507288949/
+[sc20]: http://mao.2ch.sc/test/read.cgi/linux/1516535816/
+[sc21]: http://mao.2ch.sc/test/read.cgi/linux/1540656394/
+[sc22]: http://mao.2ch.sc/test/read.cgi/linux/1551877588/
+[sc-im01]: http://mao.2ch.sc/test/read.cgi/linux/1551889442/
+[sc-im02]: http://mao.2ch.sc/test/read.cgi/linux/1584619744/
