@@ -25,6 +25,7 @@ JD 21   | 2018-10-28T01:06:34.93 | http://mao.5ch.net/test/read.cgi/linux/154065
 JD 22   | 2019-03-06T22:06:28.90 | http://mao.5ch.net/test/read.cgi/linux/1551877588/       | [sc22]
 JDim 01 | 2019-03-07T01:24:02.89 | http://mao.5ch.net/test/read.cgi/linux/1551889442/       | [sc-im01]
 JDim 02 | 2020-03-19T21:09:04.43 | http://mao.5ch.net/test/read.cgi/linux/1584619744/       | [sc-im02]
+JDim 03a | 2020-07-05T13:38:09.50 | https://mao.5ch.net/test/read.cgi/linux/1593923889/       | [sc-im03a]
 
 - hayabusa6 までは XXX.5ch.net にリダイレクトされる (2020-04-18)
 - mao は mao.2ch.net でもアクセス可能 (2020-04-18)
@@ -44,3 +45,4 @@ JDim 02 | 2020-03-19T21:09:04.43 | http://mao.5ch.net/test/read.cgi/linux/158461
 [sc22]: http://mao.2ch.sc/test/read.cgi/linux/1551877588/
 [sc-im01]: http://mao.2ch.sc/test/read.cgi/linux/1551889442/
 [sc-im02]: http://mao.2ch.sc/test/read.cgi/linux/1584619744/
+[sc-im03a]: http://mao.2ch.sc/test/read.cgi/linux/1593923889/
