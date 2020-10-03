@@ -4,3 +4,4 @@ Homeには各ページへのリンクを載せる。
 * [[開発版のワークフローとブランチ]]
 * [[GTK3版スレビューのタッチスクリーン操作]]
 * [[玉葱版の調査]]
+* [GTK4 GtkStockの廃止](https://github.com/ma8ma/JDim/wiki/GTK4-deprecated-GtkStock)
