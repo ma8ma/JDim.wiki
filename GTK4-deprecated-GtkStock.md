@@ -36,3 +36,8 @@ Stack Overflow に `GtkStock` を置き換える方法について質問と回�
 変更せず `GtkStock` を使う | GTK4には移行しない、または当分の間保留にする
 `GtkStock` を置き換えるが従来の見た目を維持する | 公式の方針には従わずに見た目を維持する
 `GtkStock` をアイコンまたはラベルに変更する | 公式の方針に倣って見た目を変更する
+
+## GtkButtonの更新案 比較 スクリーンショット
+KDE + GTK 3.24 環境で撮影
+
+![gtkstock-label-icon](https://user-images.githubusercontent.com/15698961/94992078-5dc64000-05c2-11eb-9563-b2a048a014a3.png)
