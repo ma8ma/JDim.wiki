@@ -28,11 +28,13 @@ JDim 02 | 2020-03-19T21:09:04.43 | http://mao.5ch.net/test/read.cgi/linux/158461
 JDim 03a | 2020-07-05T13:38:09.50 | https://mao.5ch.net/test/read.cgi/linux/1593923889/       | [sc-im03a]
 JDim 03b | 2020-07-08T00:07:24.82 | https://mao.5ch.net/test/read.cgi/linux/1594134444/       | [sc-im03b]
 JDim 03c | 2020-07-08T00:41:09.20 | https://mao.5ch.net/test/read.cgi/linux/1594136469/       | [sc-im03c]
+JDim 04 | 2020-08-18T12:56:39.12 | https://mao.5ch.net/test/read.cgi/linux/1597722999/       | [sc-im04]
 
 
 - hayabusa6 までは XXX.5ch.net にリダイレクトされる (2020-04-18)
 - mao は mao.2ch.net でもアクセス可能 (2020-04-18)
-- XXX.2ch.sc のURLは maguro.2ch.sc へリダイレクトされる (2020-04-18)
+- XXX.2ch.sc のURLは maguro.2ch.sc へリダイレクトされる (2020-04-18)  
+  リダイレクトされなくなった？(2020-10-31)
 
 [sc12]: http://maguro.2ch.sc/test/read.cgi/linux/1360679830/
 [sc13]: http://hayabusa6.2ch.sc/test/read.cgi/linux/1401975056/
@@ -51,3 +53,4 @@ JDim 03c | 2020-07-08T00:41:09.20 | https://mao.5ch.net/test/read.cgi/linux/1594
 [sc-im03a]: http://mao.2ch.sc/test/read.cgi/linux/1593923889/
 [sc-im03b]: http://mao.2ch.sc/test/read.cgi/linux/1594134444/
 [sc-im03c]: http://mao.2ch.sc/test/read.cgi/linux/1594136469/
+[sc-im04]: https://maguro.2ch.sc/test/read.cgi/linux/1597722999/
