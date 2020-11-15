@@ -29,6 +29,7 @@ JDim 03a | 2020-07-05T13:38:09.50 | https://mao.5ch.net/test/read.cgi/linux/1593
 JDim 03b | 2020-07-08T00:07:24.82 | https://mao.5ch.net/test/read.cgi/linux/1594134444/       | [sc-im03b]
 JDim 03c | 2020-07-08T00:41:09.20 | https://mao.5ch.net/test/read.cgi/linux/1594136469/       | [sc-im03c]
 JDim 04 | 2020-08-18T12:56:39.12 | https://mao.5ch.net/test/read.cgi/linux/1597722999/       | [sc-im04]
+JDim 05 | 2020-10-26T16:28:48.65 | https://mao.5ch.net/test/read.cgi/linux/1603697328/       | [sc-im05]
 
 
 - hayabusa6 までは XXX.5ch.net にリダイレクトされる (2020-04-18)
@@ -53,4 +54,5 @@ JDim 04 | 2020-08-18T12:56:39.12 | https://mao.5ch.net/test/read.cgi/linux/15977
 [sc-im03a]: http://mao.2ch.sc/test/read.cgi/linux/1593923889/
 [sc-im03b]: http://mao.2ch.sc/test/read.cgi/linux/1594134444/
 [sc-im03c]: http://mao.2ch.sc/test/read.cgi/linux/1594136469/
-[sc-im04]: https://maguro.2ch.sc/test/read.cgi/linux/1597722999/
+[sc-im04]: http://mao.2ch.sc/test/read.cgi/linux/1597722999/
+[sc-im05]: http://mao.2ch.sc/test/read.cgi/linux/1603697328/
