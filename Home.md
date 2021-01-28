@@ -5,3 +5,4 @@ Homeには各ページへのリンクを載せる。
 * [[GTK3版スレビューのタッチスクリーン操作]]
 * [[玉葱版の調査]]
 * [GTK4 GtkStockの廃止](https://github.com/ma8ma/JDim/wiki/GTK4-deprecated-GtkStock)
+* [GTKライブラリのライフサイクルについて予想](https://github.com/ma8ma/JDim/wiki/GTK-life-cycle-expectation)
