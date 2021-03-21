@@ -64,10 +64,17 @@ GTK4リリースから3年後の2024年にGTK5がリリースされてGTK3がサ
 Debian bullseyeには[おそらくGTK4が入らない][5]ためDebianとUbuntu両方にそろうのは2023年になる。
 また、bullseyeをサポートしている間(2026年頃まで)はJDim GTK3版を維持する必要がある。
 
-[5]: https://tracker.debian.org/pkg/gtk+4.0
+[5]: https://tracker.debian.org/pkg/gtk4
 
 
 ## まとめ
 - ライブラリの更新を何もしない場合は2030年くらいまではJDimをビルドできるはず
 - 早期にバージョンを移行するとGTK4が利用できないディストロはサポートできなくなる
 - 現状のサポート体制では2026年頃になるまでGTK4をフルに利用できない
+
+## 参考文献
+
+- <https://blog.gtk.org/2020/12/16/gtk-4-0/>
+- <https://developer.gnome.org/gtk4/>
+- <https://tracker.debian.org/pkg/gtk4>
+- <https://rpms.remirepo.net/rpmphp/zoom.php?rpm=gtk4>
