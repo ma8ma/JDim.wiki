@@ -1,4 +1,5 @@
 # GTK4 GtkStockの廃止
+**edit**: GtkStockは上流masterブランチから取り除かれた ([JDimproved/JDim#482](https://github.com/JDimproved/JDim/issues/482))
 
 ## はじめに
 JDimは2020年10月時点でラベルやアイコンの設定に `GtkStock` を利用しています。
