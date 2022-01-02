@@ -34,7 +34,7 @@ JDim 06 | 2020-11-14T21:53:19.14 | https://mao.5ch.net/test/read.cgi/linux/16053
 JDim 07 | 2020-12-02T05:58:23.44 | https://mao.5ch.net/test/read.cgi/linux/1606856303/       | [sc-im07]
 JDim 07b | 2020-12-31T16:16:22.03 | https://mao.5ch.net/test/read.cgi/linux/1609398982/       | [sc-im07b]
 JDim 07c | 2020-01-03T08:26:38.11 | https://mao.5ch.net/test/read.cgi/linux/1609629998/       | [sc-im07c]
-JDim 08w | 2020-03-15T13:18:39.83 | https://mao.5ch.net/test/read.cgi/linux/1615781919/       | [sc-im08w]
+JDim 08w | 2021-03-15T13:18:39.83 | https://mao.5ch.net/test/read.cgi/linux/1615781919/       | [sc-im08w]
 
 
 
