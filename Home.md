@@ -7,3 +7,4 @@ Homeには各ページへのリンクを載せる。
 * [GTK4 GtkStockの廃止](https://github.com/ma8ma/JDim/wiki/GTK4-deprecated-GtkStock)
 * [GTKライブラリのライフサイクルについて予想](https://github.com/ma8ma/JDim/wiki/GTK-life-cycle-expectation)
 * [ダークモードのアイデア](https://github.com/ma8ma/JDim/wiki/Darkmode-idea)
+* [GTK4のアレ](https://github.com/ma8ma/JDim/wiki/migrating-gtk4-is-hard.md)
