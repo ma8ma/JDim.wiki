@@ -42,6 +42,7 @@ JDim 08 no-w | 2021-03-16T12:07:23.35 | https://mao.5ch.net/test/read.cgi/linux/
 - mao は mao.2ch.net でもアクセス可能 (2020-04-18)
 - XXX.2ch.sc のURLは maguro.2ch.sc へリダイレクトされる (2020-04-18)  
   リダイレクトされなくなった？(2020-10-31)
+- xxx.2ch.netはHTTPリダイレクトされない、xxx.5ch.netに変えて接続する必要がある (2023-09-05)
 
 [sc12]: http://maguro.2ch.sc/test/read.cgi/linux/1360679830/
 [sc13]: http://hayabusa6.2ch.sc/test/read.cgi/linux/1401975056/
