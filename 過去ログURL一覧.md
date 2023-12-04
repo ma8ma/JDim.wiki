@@ -37,6 +37,7 @@ JDim 07c | 2020-01-03T08:26:38.11 | https://mao.5ch.net/test/read.cgi/linux/1609
 JDim 08 w | 2021-03-15T13:18:39.83 | https://mao.5ch.net/test/read.cgi/linux/1615781919/       | [sc-im08w]
 JDim 07d | 2021-02-12T14:25:02.82 | https://mao.5ch.net/test/read.cgi/linux/1613107502/      | [sc-im07d]
 JDim 08 no-w | 2021-03-16T12:07:23.35 | https://mao.5ch.net/test/read.cgi/linux/1615864043/      | [sc-im08now]
+JDim 09 no-w | 2023-07-12T17:43:53.42 | https://mao.5ch.net/test/read.cgi/linux/1689151433/ (NG4)     | [sc-im09now]
 
 - hayabusa6 までは XXX.5ch.net にリダイレクトされる (2020-04-18)
 - mao は mao.2ch.net でもアクセス可能 (2020-04-18)
@@ -70,3 +71,4 @@ JDim 08 no-w | 2021-03-16T12:07:23.35 | https://mao.5ch.net/test/read.cgi/linux/
 [sc-im08w]: https://maguro.2ch.sc/test/read.cgi/linux/1615781919/
 [sc-im07d]: https://maguro.2ch.sc/test/read.cgi/linux/1613107502/
 [sc-im08now]: https://maguro.2ch.sc/test/read.cgi/linux/1615864043/
+[sc-im09now]: https://maguro.2ch.sc/test/read.cgi/linux/1689151433/
